@@ -1,38 +1,31 @@
 # EmbedHarbor
 
-**Embedded Security, SBOM & Trusted Delivery**
+We build open-source tools and a workspace for teams that ship connected products. Start with one software bill of materials (SBOM), then follow it across firmware releases.
 
-EmbedHarbor focuses on practical tools and reference resources for embedded security, software supply chain transparency, SBOM, and IoT cybersecurity compliance.
+| What do you need to do? | Start here |
+| --- | --- |
+| Inspect a private CycloneDX or SPDX file, preview repairs and undo them offline | [ehbom CLI](https://github.com/EmbedHarbor/ehbom) |
+| Check an SBOM on a pull request without uploading it to a service | [ehbom for GitHub Actions](https://github.com/EmbedHarbor/ehbom-action) |
+| See what changed between two firmware releases | [Explore the synthetic HG-100 comparison](https://embedharbor.com/examples/firmware-sbom-diff/?utm_source=github&utm_medium=referral&utm_campaign=ehbom&utm_content=org_firmware) |
+| Find the SBOM revision captured for a particular product version | [Explore the EmbedHarbor workspace](https://embedharbor.com/product/sbom-management/?utm_source=github&utm_medium=referral&utm_campaign=ehbom&utm_content=org_product) |
 
-## CRA Readiness
+## Try a reversible repair
 
-We focus on helping connected-product teams understand software inventory and prepare security evidence. Readiness resources support preparation; they do not constitute certification or a determination of legal compliance.
+On macOS or Linux with Homebrew, install ehbom and run a repair and undo on a bundled synthetic file.
 
-## Trusted Delivery
+```sh
+brew install embedharbor/tap/ehbom
+brew test embedharbor/tap/ehbom
+```
 
-Our focus is clearer software provenance, supplier SBOM interoperability, and reviewable delivery evidence. A parsed or schema-valid SBOM alone does not establish completeness, authenticity, or trust.
+[Download for Windows, macOS or Linux](https://github.com/EmbedHarbor/ehbom/releases/latest) · [Watch the 45-second demo](https://cdn.jsdelivr.net/gh/EmbedHarbor/ehbom@main/docs/media/ehbom-demo-45s.mp4) · [Try a sample online](https://embedharbor.com/tools/sbom-validator-and-repair/?utm_source=github&utm_medium=referral&utm_campaign=ehbom&utm_content=org_sample)
 
-## Open-source Projects
+The CLI runs offline. A validation result covers the checks you selected. The hosted validator sends uploaded files to EmbedHarbor for assessment. Use the bundled examples for public discussions and keep private inventories local.
 
-Two projects are planned and undergoing preparation before public release:
+## Join the project
 
-- **Embedded SBOM Examples** — practical examples and guidance for embedded firmware, IoT devices, and software supply chains.
-- **Supplier SBOM Test Cases** — cases for validation, interoperability, references, and delivery quality.
+[Share a use case](https://github.com/EmbedHarbor/ehbom/discussions) or [pick a starter issue](https://github.com/EmbedHarbor/ehbom/contribute). We especially welcome small examples of confusing diagnostics and reproducible tests.
 
-Source code and releases are not yet publicly available. Scope and licensing remain subject to review.
+Report suspected vulnerabilities privately using our [security policy](https://github.com/EmbedHarbor/.github/blob/main/SECURITY.md). Please keep customer data and credentials out of public issues.
 
-## Free Online Tools
-
-Explore the [SBOM Validator](https://embedharbor.com/tools/sbom-validator/). Format checks should be interpreted within the tool's stated scope.
-
-## Documentation & Resources
-
-Visit [embedharbor.com](https://embedharbor.com) for current resources and product availability. Early Access offerings are not generally available releases.
-
-## Official Website
-
-[embedharbor.com](https://embedharbor.com) · [Contact](mailto:danny.wu@embedharbor.com)
-
-## Security & Responsible Disclosure
-
-Please report suspected vulnerabilities privately to [danny.wu@embedharbor.com](mailto:danny.wu@embedharbor.com). Do not post credentials, customer data, or exploit details in public issues. See our [security policy](https://github.com/EmbedHarbor/.github/blob/main/SECURITY.md).
+[Website](https://embedharbor.com/) · [Contact](mailto:danny.wu@embedharbor.com)
