@@ -5,7 +5,7 @@ We build open-source tools and a workspace for teams that ship connected product
 | What do you need to do? | Start here |
 | --- | --- |
 | Inspect a private CycloneDX or SPDX file, preview repairs and undo them offline | [ehbom CLI](https://github.com/EmbedHarbor/ehbom) |
-| Check an SBOM on a pull request without uploading it to a service | [ehbom for GitHub Actions](https://github.com/EmbedHarbor/ehbom-action) |
+| Check an SBOM on a pull request without uploading it to a service | [ehbom on GitHub Marketplace](https://github.com/marketplace/actions/ehbom-sbom-validator) · [Action source](https://github.com/EmbedHarbor/ehbom-action) |
 | See what changed between two firmware releases | [Explore the synthetic HG-100 comparison](https://embedharbor.com/examples/firmware-sbom-diff/?utm_source=github&utm_medium=referral&utm_campaign=ehbom&utm_content=org_firmware) |
 | Find the SBOM revision captured for a particular product version | [Explore the EmbedHarbor workspace](https://embedharbor.com/product/sbom-management/?utm_source=github&utm_medium=referral&utm_campaign=ehbom&utm_content=org_product) |
 
@@ -24,7 +24,7 @@ The CLI runs offline. A validation result covers the checks you selected. The ho
 
 ## Join the project
 
-[Share a use case](https://github.com/EmbedHarbor/ehbom/discussions) or [pick a starter issue](https://github.com/EmbedHarbor/ehbom/contribute). We especially welcome small examples of confusing diagnostics and reproducible tests.
+[Share a use case](https://github.com/EmbedHarbor/ehbom/discussions) or [pick a starter issue](https://github.com/EmbedHarbor/ehbom/labels/good%20first%20issue). We especially welcome small examples of confusing diagnostics and reproducible tests.
 
 Report suspected vulnerabilities privately using our [security policy](https://github.com/EmbedHarbor/.github/blob/main/SECURITY.md). Please keep customer data and credentials out of public issues.
 
