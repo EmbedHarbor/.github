@@ -1,0 +1,15 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "version": 1,
+  "metadata": {
+    "component": {
+      "type": "firmware",
+      "name": "HG-100",
+      "version": "1.4.3"
+    }
+  },
+  "components": [
+    {"type": "library", "name": "HarborLink SDK", "version": "4.3.0"}
+  ]
+}

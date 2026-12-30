@@ -1,0 +1,6 @@
+HG-100 1.4.3 | TEST | CycloneDX 1.6
+CycloneDX Creator Organization | Fill if Missing
+Before: (missing) | BOM version 1
+After:  Northbay Wireless | BOM version 2
+Fill the missing creator in a new revision.
+The preview leaves the original file unchanged.

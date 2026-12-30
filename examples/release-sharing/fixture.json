@@ -1,0 +1,20 @@
+{
+  "viewer": "Demo Devices",
+  "grant": {
+    "supplier": "Northbay Wireless",
+    "product": "W2",
+    "recipient": "Demo Devices",
+    "active": true,
+    "original_sbom": false
+  },
+  "versions": [
+    {"product": "W2", "environment": "PROD", "version": "2.3.0", "status": "released"},
+    {"product": "W2", "environment": "PROD", "version": "2.4.0", "status": "released"},
+    {"product": "W2", "environment": "PROD", "version": "2.5.0", "status": "draft"}
+  ],
+  "local_snapshot": {
+    "owner": "Demo Devices",
+    "release": "Smart Light X1 1.2.1",
+    "reference": "W2 2.3.0 PROD"
+  }
+}

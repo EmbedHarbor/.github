@@ -1,0 +1,9 @@
+{
+  "advisory": "DEMO-W2-07",
+  "batches": [
+    {"id": "L-120", "product": "Smart Light X1", "release": "1.2.0", "manufactured": 50000, "shipped": 42000, "status": "under investigation"},
+    {"id": "L-121", "product": "Smart Light X1", "release": "1.2.1", "manufactured": 30000, "shipped": 25000, "status": "not affected"},
+    {"id": "G-300", "product": "Gateway G1", "release": "3.0.0", "manufactured": 12000, "shipped": 8000, "status": "under investigation"},
+    {"id": "G-310", "product": "Gateway G1", "release": "3.1.0", "manufactured": 8000, "shipped": 5000, "status": "fixed"}
+  ]
+}

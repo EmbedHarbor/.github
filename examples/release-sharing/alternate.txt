@@ -1,0 +1,4 @@
+Fictional recipient | Demo Devices
+Live releases | access unavailable
+Original SBOM | access unavailable
+Local sealed reference | Smart Light X1 1.2.1 | W2 2.3.0 PROD

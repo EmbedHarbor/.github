@@ -1,0 +1,6 @@
+Fictional release | HG-100/1.4.2 | sealed 2026-06-10 UTC
+Frozen SBOM revision 3
+Evidence cutoff | 2026-06-20 18:00 UTC
+  2026-06-11 | Initial assessment
+  2026-06-18 | Follow-up assessment
+Assessments available by cutoff | 2

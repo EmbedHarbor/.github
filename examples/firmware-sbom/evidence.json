@@ -1,0 +1,24 @@
+{
+  "manifest": {
+    "product": "HG-100",
+    "release": "1.4.2",
+    "environment": "PROD",
+    "files": {
+      "firmware": {
+        "revision": 1,
+        "bytes": 31,
+        "sha256": "b79e25dc421257a17d8659fad966ded8a96763d0cce1f90692e533df43e6dfcc"
+      },
+      "sbom": {
+        "revision": 1,
+        "bytes": 65,
+        "sha256": "aab97b66b10d9ff5b3d8469e50080a0c0177540faf7b834258bf73eaee46aeec"
+      }
+    }
+  },
+  "samples": {
+    "firmware": "Fictional HG-100 firmware 1.4.2",
+    "sbom": "{\"product\":\"HG-100\",\"version\":\"1.4.2\",\"components\":[\"radio 2.1\"]}",
+    "alternateSbom": "{\"product\":\"HG-100\",\"version\":\"1.4.3\",\"components\":[\"radio 2.2\"]}"
+  }
+}
