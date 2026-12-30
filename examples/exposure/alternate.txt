@@ -1,0 +1,10 @@
+Advisory DEMO-W2-07
+Smart Light X1 | 50,000 manufactured under review | known shipped: 42,000
+  L-120 | 1.2.0 | under investigation
+  L-121 | 1.2.1 | not affected
+Gateway G1 | 12,000 manufactured under review | known shipped: unknown | batches missing shipment data: 1
+  G-300 | 3.0.0 | under investigation
+  G-310 | 3.1.0 | fixed
+All batches | 100,000 manufactured
+Manual comparison across products | 62,000 manufactured under review | known shipped: 42,000 | batches missing shipment data: 1
+Batch estimates cannot confirm individual device status.

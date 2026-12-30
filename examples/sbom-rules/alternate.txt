@@ -1,0 +1,6 @@
+HG-100 1.4.3 | TEST | CycloneDX 1.6
+CycloneDX Creator Organization | Fill if Missing
+Before: Northbay Labs | BOM version 1
+After:  Northbay Labs | BOM version 1
+Skipped. Keep the existing creator.
+The preview leaves the original file unchanged.

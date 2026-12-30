@@ -1,0 +1,34 @@
+{
+  "model": "Synthetic teaching data for one advisory. This is not a standard VEX document.",
+  "supplier": "Northbay Wireless",
+  "advisory": "DEMO-W2-07",
+  "sdk": "HarborLink SDK 4.2",
+  "statement": {
+    "revision": 1,
+    "published": true,
+    "module": "Wi-Fi Module W2 2.3.0",
+    "build": "W2-230",
+    "status": "not_affected",
+    "reason": "The build excludes the vulnerable code."
+  },
+  "authorized_oems": ["Demo Devices Ltd.", "Atlas Controls"],
+  "requests": [
+    {"id": "R1", "oem": "Demo Devices Ltd.", "build": "W2-230"},
+    {"id": "R2", "oem": "Atlas Controls", "build": "W2-230"},
+    {"id": "R3", "oem": "Atlas Controls", "build": "W2-231"},
+    {"id": "R4", "oem": "Unlisted OEM", "build": "W2-230"}
+  ],
+  "review": {
+    "oem": "Demo Devices Ltd.",
+    "sdk_sources": {
+      "Smart Light X1 1.2.1": ["W2-230"],
+      "Home Gateway G1 3.0.0": ["W2-230", "local diagnostic tool"]
+    },
+    "closure_confirmed_by_oem": {"Smart Light X1 1.2.1": 1}
+  },
+  "withdrawal": {
+    "revision": 2,
+    "withdraws": 1,
+    "reason": "The build record came from another build."
+  }
+}

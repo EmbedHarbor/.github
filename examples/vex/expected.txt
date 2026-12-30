@@ -1,0 +1,18 @@
+SIMULATION | No messages sent
+Northbay Wireless | Wi-Fi Module W2 2.3.0 | W2-230
+HarborLink SDK 4.2 | not_affected | The build excludes the vulnerable code.
+
+Supplier review
+  R1  Demo Devices Ltd. -> DEMO-W2-07 rev 1
+  R2  Atlas Controls -> DEMO-W2-07 rev 1
+  R3  Skipped (W2-231 is outside scope)
+  R4  Skipped (no authorization)
+  2 separate replies reuse 1 published revision.
+
+OEM review | Demo Devices Ltd.
+  Smart Light X1 1.2.1 | Closed (OEM confirmed rev 1 for the only source)
+  Home Gateway G1 3.0.0 | Investigating (check local diagnostic tool)
+
+Withdrawal rev 2 | The build record came from another build.
+  Smart Light X1 1.2.1 | Closed -> Reopened (rev 1 withdrawn, reassess W2-230)
+  Home Gateway G1 3.0.0 | Still investigating (rev 1 withdrawn, reassess W2-230)

@@ -1,0 +1,6 @@
+Release HG-100 1.4.2 PROD
+Manifest signature VERIFIED with a temporary demo key
+Firmware bytes MATCH
+SBOM bytes MATCH
+File pair MATCH
+Supplier identity and SBOM completeness remain unverified.

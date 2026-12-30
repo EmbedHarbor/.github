@@ -1,0 +1,6 @@
+Fictional recipient | Demo Devices
+Live releases | Northbay Wireless | W2
+  PROD | 2.3.0
+  PROD | 2.4.0
+Original SBOM | access unavailable
+Local sealed reference | Smart Light X1 1.2.1 | W2 2.3.0 PROD
